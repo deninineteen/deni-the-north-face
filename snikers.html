@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <title>The North Face - Sneakers</title>
+        <link rel="stylesheet" href="snikers.css" />
+    </head>
+    <body>
+        <audio id="bg-music" loop>
+            <source src="last.mp3" type="audio/mpeg" />
+        </audio>
+        <div class="modal" id="loginModal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+
+                <h3>Вход в аккаунт</h3>
+
+                <input type="text" placeholder="Логин" />
+                <input type="password" placeholder="Пароль" />
+
+                <button class="login-btn">Войти</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <div class="logo">
+                <a href="index.html">
+                    <img
+                        src="656f48ccf22b3ebeb0611382fe8296b8.jpg"
+                        alt=""
+                        height="40px"
+                        width="90px"
+                    />
+                </a>
+            </div>
+            <div class="menu">
+                <a href="men.html">Мужские</a>
+                <a href="woman.html">Женские</a>
+                <a href="kids.html">Детские</a>
+                <a href="#">Кроссовки</a>
+            </div>
+            <div class="card2">
+                <a href="karta.html">Привязать карту</a>
+            </div>
+        </div>
+
+        <!-- <div class="search-bar">
+            <input type="text" placeholder="Поиск..." />
+        </div> -->
+
+        <div class="search-underline">
+            <input type="text" id="searchInput" placeholder="Поиск" />
+        </div>
+
+        <hr />
+
+        <main class="catalog">
+            <div class="card">
+                <img src="Clyffe-Shoes.avif" alt="" />
+                <p class="title">Men’s Clyffe</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Glenclyffe-Low-GORETEX-Shoes.avif" alt="" />
+                <p class="title">Men’s Goretex</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Hedgehog-06-RVST-Shoes.avif" alt="" />
+                <p class="title">Men’s Hedgehog</p>
+                <span class="price">$85</span>
+                <button class="add">+ Add</button>
+            </div>
+            <div class="card">
+                <img src="Hedgehog-06-RVST-GORETEX-Shoes.avif" alt="" />
+                <p class="title">Men’s Hedjehog</p>
+                <span class="price">$200</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Glenclyffe-Urban-Low-Shoes.avif" alt="" />
+                <p class="title">Men’s Urban</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Clyffe-Suede-Shoes.avif" alt="" />
+                <p class="title">Men’s Suede</p>
+                <span class="price">$85</span>
+                <button class="add">+ Add</button>
+            </div>
+            <div class="card">
+                <img src="Offtrail-Tech-GORETEX-Shoes.avif" alt="" />
+                <p class="title">Men’s Tech</p>
+                <span class="price">$200</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Womens-VECTIV-Enduris-4-Race-Edition-Shoes.avif" alt="" />
+                <p class="title">Men’s Enduris</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Summit-Series-VECTIV-Pro-3-Shoes.avif" alt="" />
+                <p class="title">Women’s Series</p>
+                <span class="price">$85</span>
+                <button class="add">+ Add</button>
+            </div>
+            <div class="card">
+                <img src="Womens-VECTIV-Enduris-4-Shoes.avif" alt="" />
+                <p class="title">Women’s Vectiv</p>
+                <span class="price">$200</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="aiel.avif" alt="" />
+                <p class="title">Women’s Goretex</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="aiel2.avif" alt="" />
+                <p class="title">Women’s Suede</p>
+                <span class="price">$85</span>
+                <button class="add">+ Add</button>
+            </div>
+            <div class="card">
+                <img src="aiel3.avif" alt="" />
+                <p class="title">Women’s Fest</p>
+                <span class="price">$200</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Womens-Altamesa-300-Shoes.avif" alt="" />
+                <p class="title">Women’s Altamesa</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="dada.avif" alt="" />
+                <p class="title">Women’s Knis</p>
+                <span class="price">$85</span>
+                <button class="add">+ Add</button>
+            </div>
+            <div class="card">
+                <img src="nene.avif" alt="" />
+                <p class="title">Women’s Hike</p>
+                <span class="price">$200</span>
+                <button class="add">+ Add</button>
+            </div>
+                        <div class="card">
+                <img src="Clyffe-Shoes.avif" alt="" />
+                <p class="title">Men’s Clyffe</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Glenclyffe-Low-GORETEX-Shoes.avif" alt="" />
+                <p class="title">Men’s Goretex</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Hedgehog-06-RVST-Shoes.avif" alt="" />
+                <p class="title">Men’s Hedgehog</p>
+                <span class="price">$85</span>
+                <button class="add">+ Add</button>
+            </div>
+            <div class="card">
+                <img src="Hedgehog-06-RVST-GORETEX-Shoes.avif" alt="" />
+                <p class="title">Men’s Hedjehog</p>
+                <span class="price">$200</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Glenclyffe-Urban-Low-Shoes.avif" alt="" />
+                <p class="title">Men’s Urban</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Clyffe-Suede-Shoes.avif" alt="" />
+                <p class="title">Men’s Suede</p>
+                <span class="price">$85</span>
+                <button class="add">+ Add</button>
+            </div>
+            <div class="card">
+                <img src="Offtrail-Tech-GORETEX-Shoes.avif" alt="" />
+                <p class="title">Men’s Tech</p>
+                <span class="price">$200</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Womens-VECTIV-Enduris-4-Race-Edition-Shoes.avif" alt="" />
+                <p class="title">Men’s Enduris</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Summit-Series-VECTIV-Pro-3-Shoes.avif" alt="" />
+                <p class="title">Women’s Series</p>
+                <span class="price">$85</span>
+                <button class="add">+ Add</button>
+            </div>
+            <div class="card">
+                <img src="Womens-VECTIV-Enduris-4-Shoes.avif" alt="" />
+                <p class="title">Women’s Vectiv</p>
+                <span class="price">$200</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="aiel.avif" alt="" />
+                <p class="title">Women’s Goretex</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="aiel2.avif" alt="" />
+                <p class="title">Women’s Suede</p>
+                <span class="price">$85</span>
+                <button class="add">+ Add</button>
+            </div>
+            <div class="card">
+                <img src="aiel3.avif" alt="" />
+                <p class="title">Women’s Fest</p>
+                <span class="price">$200</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="Womens-Altamesa-300-Shoes.avif" alt="" />
+                <p class="title">Women’s Altamesa</p>
+                <span class="price">$160</span>
+                <button class="add">+ Add</button>
+            </div>
+
+            <div class="card">
+                <img src="dada.avif" alt="" />
+                <p class="title">Women’s Knis</p>
+                <span class="price">$85</span>
+                <button class="add">+ Add</button>
+            </div>
+            <div class="card">
+                <img src="nene.avif" alt="" />
+                <p class="title">Women’s Hike</p>
+                <span class="price">$200</span>
+                <button class="add">+ Add</button>
+            </div>
+        </main>
+
+        <hr />
+
+        <div class="bottom-bar">
+            <button class="cart-btn" id="cartBtn">
+                🛒 Корзина (<span id="cartCount">0</span>)
+            </button>
+            <button class="more-btn">Еще больше</button>
+        </div>
+
+        <div class="modal" id="cartModal">
+            <div class="modal-content cart-content">
+                <span class="close">&times;</span>
+                <h3>Корзина</h3>
+
+                <div class="cart-items" id="cartItems"></div>
+
+                <button class="buy-btn">Купить</button>
+            </div>
+        </div>
+
+        <div class="footer">© Simple North Face Clone. Made for practice.</div>
+
+        <script src="woman.js"></script>
+        <div id="snow"></div>
+        <script src="snow.js"></script>
+    </body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <title>The North Face - Card</title>
+        <link rel="stylesheet" href="karta.css" />
+    </head>
+    <body>
+        <div class="overlay">
+            <div class="modal">
+                <button class="close">&times;</button>
+
+                <h2>Привязка карты</h2>
+
+                <form id="cardForm">
+                    <input
+                        type="text"
+                        placeholder="Номер карты"
+                        maxlength="19"
+                        required
+                    />
+                    <div class="row">
+                        <input
+                            type="text"
+                            placeholder="MM / YY"
+                            maxlength="5"
+                            required
+                        />
+                        <input
+                            type="password"
+                            placeholder="CVC"
+                            maxlength="3"
+                            required
+                        />
+                    </div>
+                    <input type="text" placeholder="Имя владельца" required />
+
+                    <button type="submit">Привязать</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="karta.js"></script>
+    </body>
+</html>
